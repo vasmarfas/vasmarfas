@@ -29,7 +29,7 @@ screen to the store release.
 | Universal Ambient Light | [Google Play](https://play.google.com/store/apps/details?id=com.vasmarfas.UniversalAmbientLight) · [RuStore](https://www.rustore.ru/catalog/app/com.vasmarfas.UniversalAmbientLight) |
 | Notivisor | [Google Play](https://play.google.com/store/apps/details?id=com.vasmarfas.notivisor) · [RuStore](https://www.rustore.ru/catalog/app/com.vasmarfas.notivisor) |
 | ScreenVigil | [Google Play](https://play.google.com/store/apps/details?id=com.vasmarfas.screenvigil) · [RuStore](https://www.rustore.ru/catalog/app/com.vasmarfas.screenvigil) |
-| NetworkHelm | [Site](https://vasmarfas.github.io/networkhelm/) |
+| NetworkHelm | [Site](https://networkhelm.vasmarfas.com) · [Google Play](https://play.google.com/store/apps/details?id=com.vasmarfas.networkhelm) · [App Store](https://apps.apple.com/app/id6832219383) · [Microsoft Store](https://apps.microsoft.com/detail/9N9L8MS1M008) · [GitHub](https://github.com/vasmarfas/networkhelm/releases) |
 | SMSNode | [Google Play](https://play.google.com/store/apps/details?id=com.vasmarfas.smsnode) · [App Store](https://apps.apple.com/app/id6760977645) · [Microsoft Store](https://apps.microsoft.com/detail/9NVHGS0T2HD2) · [RuStore](https://www.rustore.ru/catalog/app/com.vasmarfas.smsnode) · [Server](https://github.com/vasmarfas/SMSNodeBackend) |
 | Dota Diviner | [Site](https://dotadiviner.com) · [Google Play](https://play.google.com/store/apps/details?id=ru.vasmarfas.dotadivinerapp) · [App Store](https://apps.apple.com/app/id6741724843) · [Microsoft Store](https://apps.microsoft.com/detail/9N06XZ0QV6MT) · [RuStore](https://www.rustore.ru/catalog/app/ru.vasmarfas.dotadivinerapp) |
 
